@@ -1,2 +1,60 @@
-this is index page
-adding about on branch about
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nedal Abu Lubbad — My First Site</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; background: #0f172a; color: #e2e8f0; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 32px; background: #1e293b; }
+  nav .logo { font-weight: bold; font-size: 20px; color: #38bdf8; }
+  nav a { color: #e2e8f0; text-decoration: none; margin-left: 20px; font-size: 16px; }
+  nav a:hover { color: #38bdf8; }
+  .hero { text-align: center; padding: 90px 20px 60px; }
+  .hero h1 { font-size: 44px; margin-bottom: 16px; }
+  .hero h1 span { color: #38bdf8; }
+  .hero p { font-size: 19px; color: #94a3b8; max-width: 560px; margin: 0 auto 32px; line-height: 1.6; }
+  .badge { display: inline-block; background: #14532d; color: #4ade80; border: 1px solid #4ade80;
+           padding: 8px 18px; border-radius: 999px; font-size: 15px; }
+  .cards { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; padding: 20px 32px 70px; }
+  .card { background: #1e293b; border-radius: 14px; padding: 26px; width: 260px; }
+  .card h3 { color: #38bdf8; margin-bottom: 10px; font-size: 19px; }
+  .card p { color: #94a3b8; font-size: 15px; line-height: 1.6; }
+  footer { text-align: center; padding: 22px; color: #64748b; font-size: 14px; border-top: 1px solid #1e293b; }
+</style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Nedal.dev</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Hi, I'm <span>Nedal Abu Lubbad</span></h1>
+    <p>Systems &amp; Networks Specialist learning DevOps step by step.
+       This page was deployed automatically by my own CI/CD pipeline.</p>
+    <div class="badge">✓ Deployed by GitHub Actions</div>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Git &amp; GitHub</h3>
+      <p>Branches, commits, pull requests and merges — the foundation, learned by doing.</p>
+    </div>
+    <div class="card">
+      <h3>CI/CD Pipeline</h3>
+      <p>Every merge to main is validated, built and published to this site automatically.</p>
+    </div>
+    <div class="card">
+      <h3>Next: Azure DevOps</h3>
+      <p>The same chain, repeated in Azure DevOps — Boards, Repos and Pipelines.</p>
+    </div>
+  </section>
+
+  <footer>Built by Nedal Abu Lubbad · Pipeline: GitHub Actions → GitHub Pages</footer>
+</body>
+</html>
